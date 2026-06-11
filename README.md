@@ -45,9 +45,6 @@ I'm an aspiring **Data Scientist and GenAI builder** focused on turning raw data
 ## Find Me Online
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshaankandimalla/)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribers%3A%20Coming%20Soon-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/)
-[![Medium](https://img.shields.io/badge/Medium-Coming%20Soon-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-Followers%3A%20Coming%20Soon-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
 
 ## GitHub Stats
 
@@ -74,9 +71,6 @@ I'm an aspiring **Data Scientist and GenAI builder** focused on turning raw data
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/roshaankandimalla)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshaankandimalla/)
-[![YouTube](https://img.shields.io/badge/YouTube-Visit-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/)
-[![Medium](https://img.shields.io/badge/Medium-Read-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
 
 **Let's turn data into insight and ideas into intelligent solutions.**
 
